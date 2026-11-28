@@ -30,6 +30,7 @@ The dashboard is divided into three sections to make data analysis easier and mo
 - Power Query
 - DAX
 - Data Visualization
+- MS Excel
 
 ## 🎯 Project Objective
 
